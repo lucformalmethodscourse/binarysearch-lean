@@ -51,7 +51,7 @@ theorem binarySearchCalls_le_log_add_two (n : Nat) :
     binarySearchCalls n ≤ Nat.log2 n + 2 := by
   -- Strong induction applies because each recursive subproblem is smaller.
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
       cases n with
       | zero =>
           simp [binarySearchCalls]
